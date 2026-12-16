@@ -1,0 +1,24 @@
+requerimientos  solucion delteller  final 
+
+
+Cinco secciones con navegación interna
+
+Tabla de formación con encabezados
+
+Cuatro habilidades con ejemplos
+
+Dos proyectos con objetivos, aportes y resultados
+
+Imágenes con texto alternativo
+
+Audio con controles y transcripción
+
+Formulario GET con dos campos obligatorios
+
+Segunda página que recibe los parámetros
+
+Diseño adaptable a 375 px responsive 
+
+Foco visible para navegación con teclado
+
+Nota LEEME con pruebas y explicación de POST

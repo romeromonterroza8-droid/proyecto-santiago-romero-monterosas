@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio académico y profesional de Santiago Romero.">
+  <title>Portafolio | Santiago Romero</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="navwrap">
+    <a class="brand" href="#perfil"><span class="brandmark">MS</span><span>Santiago Romero <small style="display:block;font-weight:400;color:#cbd8e3">Portafolio tecnológico</small></span></a>
+    <nav aria-label="Navegación principal">
+      <a href="#perfil">Perfil</a><a href="#formacion">Formación</a><a href="#habilidades">Habilidades</a><a href="#proyectos">Proyectos</a><a href="#consulta">Consulta</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section id="perfil" class="hero">
+    <div><div class="eyebrow">CONECTIVIDAD, PREVENCIÓN Y CONFIANZA DIGITAL</div>
+      <h1>Comprendo las redes para ayudar a proteger la información.</h1>
+      <h2 style="font-size:1.2rem;color:#b9f0eb">Santiago Romero · Estudiante de Sistemas | Redes y ciberseguridad</h2>
+      <p>Me interesa comprender cómo se comunican los sistemas y cómo proteger la información. Me gustaría participar en proyectos de infraestructura tecnológica, monitoreo de redes y fortalecimiento de la seguridad digital.</p>
+      <a class="btn" href="#proyectos">Explorar mis proyectos ↓</a>
+    </div>
+    <div class="hero-art" aria-hidden="true"><div class="big">⌘</div><p>Ciberseguridad y redes<br>Aprendizaje continuo · Soluciones digitales</p></div>
+  </section>
+
+  <section id="formacion">
+    <div class="section-head"><span>01</span><h2>Formación</h2></div>
+    <div class="table-wrap"><table>
+      <caption>Experiencias de aprendizaje</caption>
+      <thead><tr><th scope="col">Período</th><th scope="col">Estudio / experiencia</th><th scope="col">Aprendizaje</th></tr></thead>
+      <tbody>
+        <tr><td>2024 – Actualidad</td><td>Ingeniería de Sistemas</td><td>Fundamentos de redes, sistemas operativos y programación.</td></tr>
+        <tr><td>2025</td><td>Laboratorio académico de redes</td><td>Direccionamiento IP, diagnóstico de conectividad y documentación técnica.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="habilidades">
+    <div class="section-head"><span>02</span><h2>Habilidades</h2></div>
+    <div class="skills">
+      <article class="skill"><strong>Redes</strong><p>Documento topologías sencillas y verifico conectividad en un laboratorio.</p></article><article class="skill"><strong>Linux</strong><p>Uso comandos básicos para consultar recursos y servicios.</p></article><article class="skill"><strong>Seguridad informática</strong><p>Identifico buenas prácticas de contraseñas y actualizaciones.</p></article><article class="skill"><strong>Documentación</strong><p>Registro hallazgos y procedimientos técnicos.</p></article>
+    </div>
+  </section>
+
+  <section id="proyectos">
+    <div class="section-head"><span>03</span><h2>Proyectos</h2></div>
+    <div class="projects">
+      <article class="project"><h3>Monitor de disponibilidad de red</h3>
+        <p><b>Objetivo:</b> Representar el estado de conexión de equipos de una red de práctica.</p><p><b>Aporte:</b> Organicé una tabla de dispositivos y documenté pruebas de conectividad.</p><p><b>Resultado:</b> Prototipo académico para visualizar estados y registrar observaciones.</p>
+        <a href="img/red.svg" target="_blank" rel="noopener"><img src="img/red.svg" alt="Ilustración informativa del proyecto Monitor de disponibilidad de red"></a>
+        <a class="btn" href="img/red.svg" target="_blank" rel="noopener">Ver evidencia del proyecto</a>
+      </article>
+      <article class="project"><h3>Guía de revisión de seguridad</h3>
+        <p><b>Objetivo:</b> Reunir una lista de verificación para mejorar hábitos de seguridad.</p><p><b>Aporte:</b> Clasifiqué recomendaciones sobre contraseñas, actualizaciones y copias de respaldo.</p><p><b>Resultado:</b> Guía práctica de prevención para usuarios.</p>
+        <a href="img/seguridad.svg" target="_blank" rel="noopener"><img src="img/seguridad.svg" alt="Ilustración informativa del proyecto Guía de revisión de seguridad"></a>
+        <a class="btn" href="img/seguridad.svg" target="_blank" rel="noopener">Ver evidencia del proyecto</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="media-box">
+    <div class="section-head"><span>04</span><h2>Decisión de diseño</h2></div>
+    <div class="panel"><p>Escucha una breve explicación sobre una decisión tomada en uno de los proyectos.</p>
+      <audio controls preload="metadata"><source src="media/decision_proyecto.wav" type="audio/wav">Tu navegador no puede reproducir este audio.</audio>
+      <div class="transcript"><b>Transcripción:</b> En el monitor de red decidí mostrar la información de forma ordenada para facilitar la lectura de los estados. La demostración se plantea en un entorno académico y permite explicar cómo documentar observaciones de conectividad.</div>
+    </div>
+  </section>
+
+  <section id="consulta">
+    <div class="section-head"><span>05</span><h2>Consulta de demostración</h2></div>
+    <div class="form-panel"><p>Selecciona uno de los proyectos y un tema que te gustaría conocer. Este formulario es una demostración académica y no solicita datos personales.</p>
+      <form method="get" action="consulta.html">
+        <div><label for="proyecto">Proyecto de interés</label><select id="proyecto" name="proyecto" required>
+          <option value="">-- Elige un proyecto --</option><option value="Monitor de disponibilidad de red">Monitor de disponibilidad de red</option><option value="Guía de revisión de seguridad">Guía de revisión de seguridad</option>
+        </select></div>
+        <div><label for="tema">Tema de interés</label><select id="tema" name="tema" required>
+          <option value="">-- Elige un tema --</option><option value="Seguridad de redes">Seguridad de redes</option><option value="Aprendizaje">Aprendizaje</option><option value="Herramientas utilizadas">Herramientas utilizadas</option>
+        </select></div>
+        <button class="btn" type="submit">Enviar consulta →</button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Mateo Salazar · Portafolio académico · <a href="#perfil">Volver al inicio</a></footer>
+</body>
+</html>

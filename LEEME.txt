@@ -1,0 +1,33 @@
+PORTAFOLIO WEB – Santiago Romero 
+Proyecto académico de Programación Web Básica.
+
+ARCHIVOS
+- index.html: CV / portafolio con cinco secciones.
+- consulta.html: destino del formulario GET.
+- style.css: hoja de estilos externa y adaptable.
+- img/: evidencias visuales SVG de los proyectos.
+- media/decision_proyecto.wav: explicación de una decisión de diseño.
+
+PRUEBAS REALIZADAS / PENDIENTES DE VERIFICAR EN EL NAVEGADOR
+1. Abrir index.html y recorrer los cinco enlaces del menú.
+2. Abrir cada evidencia de proyecto.
+3. Reproducir el audio y leer la transcripción equivalente.
+4. Enviar el formulario vacío: el navegador debe exigir ambos selectores.
+5. Elegir proyecto y tema y enviar. La dirección debe incluir, por ejemplo:
+   ?proyecto=Monitor+de+disponibilidad+de+red&tema=Seguridad+de+redes
+   El par proyecto=... corresponde al selector "Proyecto de interés".
+   El par tema=... corresponde al selector "Tema de interés".
+6. Probar la página con ancho de 375 px y recorrer con Tab para comprobar el foco visible.
+
+GET Y POST
+Con GET, los valores se agregan a la dirección URL como parámetros de consulta; por eso
+pueden observarse en la barra del navegador. Con POST, los valores viajan en el cuerpo
+de la solicitud HTTP y no aparecen como parámetros de la URL. Para guardarlos, un
+servidor tendría que recibir la solicitud, validar los valores, aplicar las reglas de
+seguridad y persistirlos en una base de datos o almacenamiento apropiado. Este ejercicio
+es estático y no guarda información en un servidor.
+
+FUENTES Y RECURSOS
+Los textos, ejemplos y gráficos de este portafolio son material demostrativo creado para
+el ejercicio. Los perfiles y experiencias son ficticios y deben reemplazarse por datos
+reales autorizados antes de una entrega que los presente como CV personal.

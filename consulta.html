@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consulta de demostración | Mateo Salazar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="navwrap"><a class="brand" href="index.html"><span class="brandmark">MS</span><span>Mateo Salazar<small style="display:block;font-weight:400;color:#cbd8e3">Portafolio tecnológico</small></span></a><nav><a href="index.html#perfil">Volver al portafolio</a></nav></div></header>
+<main class="confirm-wrap">
+  <section class="confirmation" aria-labelledby="titulo-confirmacion">
+    <div class="check" aria-hidden="true">✓</div>
+    <p class="eyebrow" style="color:var(--accent)">FORMULARIO RECIBIDO</p>
+    <h1 id="titulo-confirmacion">Consulta de demostración</h1>
+    <p>Esta página demuestra el envío de una selección mediante el método GET. No se han solicitado ni almacenado datos personales.</p>
+    <div class="selection">
+      <p><b>Proyecto seleccionado:</b> <span id="valor-proyecto">No recibido</span></p>
+      <p><b>Tema de interés:</b> <span id="valor-tema">No recibido</span></p>
+    </div>
+    <a class="btn" href="index.html">← Volver al portafolio</a>
+    <p id="estado" role="status" style="font-size:.9rem;color:var(--muted);margin-top:20px"></p>
+  </section>
+</main>
+<footer>© 2026 Mateo Salazar · Página de prueba del formulario</footer>
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const proyecto = params.get('proyecto');
+  const tema = params.get('tema');
+  document.getElementById('valor-proyecto').textContent = proyecto || 'No se recibió una selección';
+  document.getElementById('valor-tema').textContent = tema || 'No se recibió una selección';
+  document.getElementById('estado').textContent = (proyecto && tema)
+    ? 'Los dos valores llegaron correctamente en la dirección de esta página.'
+    : 'Para ver una consulta completa, regresa al portafolio y completa los dos selectores.';
+</script>
+</body>
+</html>
